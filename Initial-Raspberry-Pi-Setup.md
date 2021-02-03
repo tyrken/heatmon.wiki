@@ -22,6 +22,8 @@ ssh pi@raspberrypi
 # <on the RPi> Update the standard password, disable password authentication, and rename the host
 passwd
 sudo sed -i 's/#PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config
-sudo raspi-config nonint do_hostname mynewhostname
+
+# Finally, rename the RPi from the generic "raspberrypi" to something specific (change `newhostname`!) and reboot it
+sudo raspi-config nonint do_hostname newhostname
 sudo reboot
 ```
