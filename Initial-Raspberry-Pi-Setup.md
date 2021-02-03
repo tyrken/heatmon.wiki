@@ -1,4 +1,4 @@
-# Headless setup
+# Headless Setup
 
 If you want to access & configure the Raspberry Pi via SSH rather than connecting a monitor & keyboard, you can enable
 the SSH Server & copy in your WiFi SSID and password so it connects to your network automatically.
@@ -8,7 +8,9 @@ the SSH Server & copy in your WiFi SSID and password so it connects to your netw
 1. Edit the `wpa_supplicant.conf` file now on the SD card to fill in your WiFi SSID and password or encrypted PSK.  Use a non-formatting non-renaming editor.
 1. Eject the SD card, plug it into the RPi and let it boot - it can take 5 mins for the initial boot to proceed enough for `ssh pi@raspberrypi` to work, with the standard default password of `raspberry`.
 
-I strongly recommend passwordless authentication via your local SSH key:
+# Switching to SSH key based authentication
+
+I strongly recommend switching from passwords to authentication via your local SSH key, usually stored on your laptop at `~/.ssh/id_rsa` (private key) and `~/.ssh/id_rsa.pub` (public key):
 
 ```sh
 # <on your PC/Laptop> Copy your SSH public key to the RPi for future passwordless authentication
