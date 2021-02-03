@@ -1,17 +1,17 @@
-After completing [[Initial Raspberry Pi Setup]] or otherwise getting access to a working RPi, you should clone this repo there to continue, then cd into the [setup](/tyrken/heatmon/setup/) folder and run the `setup.sh` script:
+After completing [[Initial Raspberry Pi Setup]] or otherwise getting access to a working RPi, clone this repo to it to continue, cd into the [setup](/tyrken/heatmon/setup/) folder and run the `setup.sh` script:
 
 ```bash
-# Install & setup git (skip if you've already done some of this)
+# Install & setup git (skip if you've already done this)
 sudo apt update
 sudo apt install -y git
 git config --global user.name "Your Name"
 git config --global user.email "youremail@somedomain.com"
 
 # Clone the repo
-git clone https://github.com/tyrken/heatmon.git
+git clone https://github.com/tyrken/heatmon
 
-# Run the main setup script - this is automated and can take a long time
+# Run the main setup script - this is automated and can take many minutes
 cd heatmon/setup
 ./setup.sh
-# ... hopefully it will eventually display "Finished."
+# ... hopefully it will eventually display "Finished at ..."
 ```
