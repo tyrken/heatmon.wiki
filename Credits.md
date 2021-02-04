@@ -1,0 +1,1 @@
+Many thanks to the people of the [OpenTRV community](http://lists.opentrv.org.uk/listinfo/opentrv-dev) that helped, particularly Damon for advice and Christoph whose [own repo](https://github.com/wintersteiger/wlmcd) and radio config was very useful when working out the detail of the message reception/decryption.
