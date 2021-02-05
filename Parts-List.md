@@ -1,4 +1,4 @@
-You will need at least the below items for the project:
+You will need at least the below items (besides some Radbots to connect to!) for the project:
 
 * **Raspberry Pi with 40-pin header**.  The precise version isn't important, but you need a relatively modern one with 40-pin header to connect to the radio board below.  I used a Raspberry Pi Zero WH (i.e. with inbuilt WiFi and pre-soldered header) from [The Pi Hut](https://thepihut.com/products/raspberry-pi-zero-wh-with-pre-soldered-header).
 * **Adafruit RFM69HCW Transceiver Radio Bonnet for 868MHz**. This is the key add-on that allows receiving the TRV messages, and avoids some tricky soldering using a naked RFM23 module.  I got mine from [Pimoroni](https://shop.pimoroni.com/products/adafruit-rfm69hcw-transceiver-radio-bonnet-868-or-915-mhz-radiofruit).
